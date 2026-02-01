@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lais Rastely | Especialista em Cabelos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              chocolate: {
+                50: '#f7f4f2',
+                100: '#ede6e3',
+                200: '#dccdc6',
+                300: '#c5ab9f',
+                400: '#a98072',
+                500: '#946252',
+                600: '#7e4b3d',
+                700: '#693c32',
+                800: '#5D4037', // Dark Brown Brand Color
+                900: '#48322d',
+                950: '#261916',
+              },
+              copper: {
+                50: '#fdf8f6',
+                100: '#fbeee9',
+                200: '#f6dacd',
+                300: '#efbdad',
+                400: '#e59682',
+                500: '#d8725b',
+                600: '#c65640',
+                700: '#a54333',
+                800: '#883a2e', // Button darker
+                900: '#713329',
+              },
+              // Custom colors from the reference image
+              'brand-beige': '#EEE4DA',
+              'brand-button': '#C68E76', // The brownish/pink button color
+              'brand-button-hover': '#A87661',
+              gold: {
+                300: '#e5c970',
+                400: '#dec665',
+                500: '#D4AF37',
+                600: '#b5932a',
+              },
+              offwhite: '#F5F0EB' // Warmer background
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Lato', 'sans-serif'],
+            },
+            backgroundImage: {
+              'salon-blur': "url('https://picsum.photos/1920/1080?grayscale&blur=4')",
+            }
+          },
+        },
+      };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Lato', sans-serif;
+        background-color: #F5F0EB;
+        color: #5D4037;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', serif;
+      }
+      /* Smooth scrolling with padding for fixed header */
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 100px;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
