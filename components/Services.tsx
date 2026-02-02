@@ -38,11 +38,11 @@ const getServiceWhatsappLink = (serviceName: string) => {
 // Helper to get Background Image
 const getBackgroundImage = (id: string, name: string) => {
   // Unsplash images related to salon services
-  if (id === 'promo1') return 'https://images.unsplash.com/photo-1605497788044-5a32c7078486?q=80&w=600&auto=format&fit=crop'; // Corte/Tools
-  if (id === 'promo2') return 'https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?q=80&w=600&auto=format&fit=crop'; // Spa/Relax
+  if (id === 'promo1') return 'https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=600&auto=format&fit=crop'; // Profissional Salon Action
+  if (id === 'promo2') return 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop'; // Cinematic Stylist
   
   const lowerName = name.toLowerCase();
-  if (lowerName.includes("mechas")) return 'https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop'; // Blonde
+  if (lowerName.includes("mechas")) return 'https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop'; // Action Shot
   if (lowerName.includes("progressiva")) return 'https://images.unsplash.com/photo-1560869713-7d0a29430803?q=80&w=600&auto=format&fit=crop'; // Smooth hair
   if (lowerName.includes("produção") || lowerName.includes("penteado")) return 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop'; // Styling
   if (lowerName.includes("tratamentos")) return 'https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?q=80&w=600&auto=format&fit=crop'; // Care
@@ -103,11 +103,11 @@ const Services: React.FC = () => {
         {/* PROMO / OFFERS BANNER */}
         <div id="ofertas" className="rounded-3xl shadow-2xl overflow-hidden relative bg-[#946252]">
           
-          {/* Background Image & Overlay for Section */}
+          {/* Background Image & Overlay for Section - Cinematic and Airy */}
           <div className="absolute inset-0 z-0">
             <img 
-               src="https://images.unsplash.com/photo-1574672280590-50d2c5e5330e?q=80&w=2000&auto=format&fit=crop"
-               alt="Textura Seda Rose Gold"
+               src="https://images.unsplash.com/photo-1595476108010-b4d1f80d9189?q=80&w=2000&auto=format&fit=crop"
+               alt=""
                className="w-full h-full object-cover opacity-60"
             />
              <div className="absolute inset-0 bg-gradient-to-r from-[#5D4037]/95 via-[#946252]/80 to-[#D4AF37]/20 mix-blend-multiply"></div>
@@ -119,7 +119,7 @@ const Services: React.FC = () => {
               Combos Promocionais
             </h2>
             <p className="text-white/95 mb-10 text-lg max-w-2xl mx-auto font-light drop-shadow-sm">
-              Qualidade premium com condições especiais para manter sua beleza em dia.
+              Qualidade premium com condições especiais para manter sua beleza em dia com a melhor especialista de Salvador.
             </p>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">

@@ -73,55 +73,27 @@ const Testimonials: React.FC = () => {
     }
   }, [reviews, isLoaded]);
 
-  // --- ESCUTA DE EVENTOS (Requisito Técnico: document.addEventListener) ---
-  useEffect(() => {
-    const handleGlobalClick = (e: MouseEvent) => {
-      const target = e.target as HTMLElement;
-      
-      // Verifica se o clique foi no botão de deletar (ou elemento interno dele)
-      const btnDelete = target.closest('.btn-delete');
-      
-      if (btnDelete) {
-        e.preventDefault();
-        e.stopPropagation();
+  // --- Função de Exclusão Direta (Padrão React) ---
+  const handleRemoveReview = (id: string) => {
+    // 1. Verificação de Segurança
+    if (!isAdmin) {
+      alert("Ação não permitida. Acesso de administrador necessário.");
+      return;
+    }
 
-        // 1. Verificação de Segurança (Lendo diretamente do storage para evitar stale closures)
-        const isSessionActive = localStorage.getItem('lais_admin_session') === 'true';
-        
-        if (!isSessionActive) {
-           alert("Ação restrita a administradores.");
-           return;
-        }
-
-        // 2. Captura do ID
-        const idParaDeletar = btnDelete.getAttribute('data-id');
-
-        if (idParaDeletar) {
-          // 3. Confirmação
-          const confirmacao = window.confirm('Tem certeza que deseja excluir?');
-          
-          if (confirmacao) {
-            // 4. Lógica de Remoção e Atualização Visual
-            setReviews((currentReviews) => {
-              const novaLista = currentReviews.filter(r => String(r.id) !== String(idParaDeletar));
-              
-              // 5. Atualização do Banco de Dados Local
-              localStorage.setItem('lais_rastely_reviews', JSON.stringify(novaLista));
-              
-              return novaLista;
-            });
-          }
-        }
-      }
-    };
-
-    document.addEventListener('click', handleGlobalClick);
-
-    // Cleanup para evitar duplicação de event listeners
-    return () => {
-      document.removeEventListener('click', handleGlobalClick);
-    };
-  }, []);
+    // 2. Confirmação
+    const confirmacao = window.confirm('Tem certeza que deseja excluir permanentemente este depoimento?');
+    
+    if (confirmacao) {
+      // 3. Atualização do Estado
+      setReviews((prev) => {
+        const novaLista = prev.filter(r => String(r.id) !== String(id));
+        // 4. Atualização imediata do LocalStorage
+        localStorage.setItem('lais_rastely_reviews', JSON.stringify(novaLista));
+        return novaLista;
+      });
+    }
+  };
 
   // --- Handlers Públicos ---
   const handlePublicSubmit = (e: React.FormEvent) => {
@@ -274,18 +246,17 @@ const Testimonials: React.FC = () => {
           {reviews.map((testimonial) => (
             <div 
               key={testimonial.id}
-              data-id={testimonial.id} // Requisito: Atributo data-id no Card
               className="bg-white/90 backdrop-blur-md p-8 rounded-2xl relative border border-white/20 hover:border-gold-400 transition-all duration-300 shadow-xl hover:-translate-y-1 group flex flex-col"
             >
               {/* Botão de Excluir (Apenas ADM) */}
               {isAdmin && (
                 <button 
                   type="button"
-                  data-id={testimonial.id} // Requisito: data-id no botão para o event listener
-                  className="btn-delete absolute top-2 right-2 p-2 bg-red-600 text-white rounded-full hover:bg-red-700 shadow-lg transition-colors z-[100] flex items-center justify-center cursor-pointer hover:scale-110 transform active:scale-95"
+                  onClick={() => handleRemoveReview(testimonial.id)}
+                  className="absolute top-2 right-2 p-2 bg-red-600 text-white rounded-full hover:bg-red-700 shadow-lg transition-colors z-[100] flex items-center justify-center cursor-pointer hover:scale-110 transform active:scale-95"
                   title="Excluir depoimento"
                 >
-                  <Trash2 className="w-4 h-4 pointer-events-none" />
+                  <Trash2 className="w-4 h-4" />
                 </button>
               )}
 
@@ -342,7 +313,7 @@ const Testimonials: React.FC = () => {
       {/* --- MODAL LOGIN ADM --- */}
       {showAdminLogin && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm animate-fade-in p-4">
-          <div className="bg-white rounded-xl p-8 max-w-sm w-full shadow-2xl relative border-2 border-gold-400">
+          <div className="bg-white rounded-xl p-8 max-sm w-full shadow-2xl relative border-2 border-gold-400">
             <button 
               onClick={() => { setShowAdminLogin(false); setLoginError(false); }}
               className="absolute top-2 right-2 text-gray-400 hover:text-chocolate-900 transition-colors"

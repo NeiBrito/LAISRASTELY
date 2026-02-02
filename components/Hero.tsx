@@ -6,15 +6,15 @@ const Hero: React.FC = () => {
   return (
     <section id="home" className="relative w-full min-h-[90vh] flex items-center justify-center overflow-hidden">
       
-      {/* Background Image with Dark Overlay as requested */}
+      {/* Background Image: High-end salon interior with warm ambient lighting and soft bokeh */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=2000&auto=format&fit=crop"
-          alt="Interior Salão de Beleza Luxuoso"
+          src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?q=80&w=2000&auto=format&fit=crop"
+          alt=""
           className="w-full h-full object-cover"
         />
-        {/* Overlay preto com 50% de transparência para legibilidade */}
-        <div className="absolute inset-0 bg-black/50"></div>
+        {/* Subtle overlay to ensure text readability while maintaining the "airy" feel */}
+        <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-20 pb-10">
@@ -23,12 +23,12 @@ const Hero: React.FC = () => {
           {/* Left: Text Content */}
           <div className="lg:w-1/2 text-left mb-8 lg:mb-0">
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-serif text-white mb-6 leading-tight animate-fade-in-up drop-shadow-lg">
-              Transforme seu cabelo <br/>
-              e eleve sua <span className="text-brand-button italic">autoestima</span>
+              Sinta a exclusividade de <br/>
+              um visual <span className="text-brand-button italic">impecável</span>
             </h1>
             
             <p className="text-lg text-gray-100 mb-8 font-light leading-relaxed max-w-lg border-l-4 border-brand-button pl-6 drop-shadow-md">
-              Especialista em cuidados capilares, penteados e tratamentos personalizados. 12 anos de experiência em realçar sua beleza natural.
+              A combinação perfeita entre técnica de visagismo e o luxo de um atendimento totalmente personalizado. Redescubra sua beleza com Lais Rastely.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
@@ -45,30 +45,17 @@ const Hero: React.FC = () => {
             </div>
           </div>
 
-          {/* Right: Hero Image (Model) */}
+          {/* Right: Hero Image - Professional hairstylist meticulously styling hair in a luxury salon */}
           <div className="lg:w-1/2 flex justify-center lg:justify-end relative">
              {/* Decorative Glow */}
              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-brand-button rounded-full blur-[120px] opacity-20"></div>
              
-             <div className="relative z-10 p-2 bg-white/5 rounded-2xl backdrop-blur-sm border border-white/10 shadow-2xl">
+             <div className="relative z-10 p-2 bg-white/5 rounded-2xl backdrop-blur-sm border border-white/10 shadow-2xl overflow-hidden">
                <img
-                src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=1000&auto=format&fit=crop"
-                alt="Cliente com mechas loiras mel radiantes e saudáveis em salão de luxo"
-                className="w-full max-w-md lg:max-w-lg rounded-xl shadow-inner object-cover h-[550px] object-center"
+                src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=1000&auto=format&fit=crop"
+                alt=""
+                className="w-full max-w-md lg:max-w-lg rounded-xl shadow-inner object-cover h-[550px] object-center transition-transform duration-700 hover:scale-105"
               />
-              
-              {/* Floating Badge for Authority */}
-              <div className="absolute bottom-8 -left-6 bg-white p-4 rounded-lg shadow-xl border-l-4 border-brand-button animate-fade-in-up hidden md:block">
-                <div className="flex items-center gap-3">
-                  <div className="flex -space-x-2">
-                    <div className="w-8 h-8 rounded-full bg-brand-button flex items-center justify-center text-white text-xs font-bold border-2 border-white">12</div>
-                  </div>
-                  <div>
-                    <p className="text-chocolate-900 font-bold text-sm">Anos de Experiência</p>
-                    <p className="text-xs text-gray-500">Especialista em Mechas</p>
-                  </div>
-                </div>
-              </div>
              </div>
           </div>
         </div>
