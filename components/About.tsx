@@ -6,14 +6,14 @@ const About: React.FC = () => {
     <section id="sobre" className="py-20 bg-brand-beige/50">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="flex flex-col md:flex-row gap-8 items-center">
+        <div className="flex flex-col md:flex-row-reverse gap-8 items-center">
           
-          {/* Card Style Photo (Left) - Professional Portrait */}
+          {/* Card Style Photo (Right) - Professional Portrait */}
           <div className="md:w-1/3 w-full">
-            <div className="bg-white p-4 rounded-lg shadow-xl border border-chocolate-100 transform -rotate-1 hover:rotate-0 transition-transform duration-500">
+            <div className="bg-white p-4 rounded-lg shadow-xl border border-chocolate-100 transform rotate-1 hover:rotate-0 transition-transform duration-500">
                <div className="aspect-w-3 aspect-h-4 w-full overflow-hidden rounded-md mb-4">
                  <img 
-                  src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=800&auto=format&fit=crop" 
+                  src="https://i.postimg.cc/RFXPHW8y/Whats-App-Image-2026-02-01-at-10-02-05-AM.jpg" 
                   alt="Lais Rastely - Especialista" 
                   className="w-full h-96 object-cover object-center"
                 />
@@ -25,8 +25,8 @@ const About: React.FC = () => {
             </div>
           </div>
 
-          {/* Content (Right) */}
-          <div className="md:w-2/3 pt-4 md:pl-8 text-left">
+          {/* Content (Left) */}
+          <div className="md:w-2/3 pt-4 md:pr-8 text-left">
             <h2 className="text-sm font-bold text-brand-button uppercase tracking-widest mb-3 flex items-center gap-2">
               <span className="w-8 h-[1px] bg-brand-button"></span>
               Sobre Lais & O Salão

@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { SALON_INFO, WHATSAPP_NUMBER } from '../constants';
 import { Instagram, MapPin, Clock, Phone, Twitter } from 'lucide-react';
@@ -66,10 +67,10 @@ const Footer: React.FC = () => {
                   <MapPin className="w-5 h-5 text-brand-button mt-1" />
                   <div>
                     <p className="font-bold">Localizada em Salvador</p>
-                    <p className="text-sm text-white/70">R. Direta da Teresinha, 829 - Alto da Terezinha</p>
+                    <p className="text-sm text-white/70">{SALON_INFO.address}</p>
                   </div>
                 </div>
-                <div className="flex items-start gap-3">
+                <div className="flex items-start gap-3 mb-6">
                   <Clock className="w-5 h-5 text-brand-button mt-1" />
                   <div>
                      <p className="font-bold">Horário de Funcionamento</p>

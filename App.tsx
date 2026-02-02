@@ -8,7 +8,6 @@ import Courses from './components/Courses';
 import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
-import ChatWidget from './components/ChatWidget';
 
 const App: React.FC = () => {
   return (
@@ -23,7 +22,6 @@ const App: React.FC = () => {
         <FAQ />
       </main>
       <Footer />
-      <ChatWidget />
     </div>
   );
 };
