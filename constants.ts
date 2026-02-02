@@ -1,3 +1,4 @@
+
 import { ServiceItem, Testimonial } from './types';
 
 export const WHATSAPP_NUMBER = "5571991350761";
@@ -14,7 +15,6 @@ export const SALON_INFO = {
 };
 
 export const SERVICES: ServiceItem[] = [
-  // Offers / Combos (IDs starting with 'promo' appear in the highlight banner)
   {
     id: 'promo1',
     name: "Combo Essencial: Corte + Escova + Lavagem",
@@ -27,7 +27,6 @@ export const SERVICES: ServiceItem[] = [
     price: "R$ 60,00",
     description: "Tratamento de brilho e maciez profundo, renovação do corte e escova modelada."
   },
-  // Menu Catalog
   {
     id: '3',
     name: "Mechas: Loiro ou Moreno Iluminado",
@@ -51,6 +50,25 @@ export const SERVICES: ServiceItem[] = [
     name: "Tratamentos Capilares",
     price: "R$ 90 - R$ 130",
     description: "Cronograma capilar, Cauterização ou Reconstrução conforme a necessidade do fio."
+  }
+];
+
+export const COURSES = [
+  {
+    id: 'course-1',
+    title: 'Especialização em Visagismo',
+    description: 'Aprenda a arte de harmonizar o visual com a personalidade e o formato do rosto da sua cliente.',
+    image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=800&auto=format&fit=crop',
+    status: 'Vagas Abertas',
+    cta: 'Inscrição'
+  },
+  {
+    id: 'course-2',
+    title: 'Colorimetria para Profissionais',
+    description: 'Domine tons e reflexos. Do moreno iluminado ao loiro platinado com segurança e saúde capilar.',
+    image: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop',
+    status: 'Vagas Abertas',
+    cta: 'Inscrição'
   }
 ];
 

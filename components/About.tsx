@@ -13,7 +13,7 @@ const About: React.FC = () => {
             <div className="bg-white p-4 rounded-lg shadow-xl border border-chocolate-100 transform -rotate-1 hover:rotate-0 transition-transform duration-500">
                <div className="aspect-w-3 aspect-h-4 w-full overflow-hidden rounded-md mb-4">
                  <img 
-                  src="https://i.postimg.cc/6Q63TrYX/Whats-App-Image-2026-02-01-at-10-02-05-AM.jpg" 
+                  src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=800&auto=format&fit=crop" 
                   alt="Lais Rastely - Especialista" 
                   className="w-full h-96 object-cover object-center"
                 />

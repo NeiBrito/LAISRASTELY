@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Scissors } from 'lucide-react';
 import Button from './Button';
@@ -37,6 +38,7 @@ const Navbar: React.FC = () => {
     { name: 'Início', href: '#home' },
     { name: 'Sobre', href: '#sobre' },
     { name: 'Serviços', href: '#servicos' },
+    { name: 'Cursos', href: '#cursos' },
     { name: 'Ofertas', href: '#ofertas' },
   ];
 
